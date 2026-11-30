@@ -9980,6 +9980,11 @@
           "sha256": "7e13e9a341db270948aa435e6e565cf1c0bff8c4019866c1c94b7c049cc2e823",
           "digest": "sha256:2c149f4109f2fd303b20d87c7ca7ab862481b4ac5b9246e68287e462bc7ce65d",
           "asset": "https://github.com/postfriday/docker-codex/releases/download/untagged-69c9c772feb9b2dfe31e/trivy-amd64.sarif"
+        },
+        "trivy-arm64.sarif": {
+          "sha256": "9657b06686ddd25c66f4672e8ebcc720b24642ff75598a69b581fe30f2883dc6",
+          "digest": "sha256:2c149f4109f2fd303b20d87c7ca7ab862481b4ac5b9246e68287e462bc7ce65d",
+          "asset": "https://github.com/postfriday/docker-codex/releases/download/untagged-69c9c772feb9b2dfe31e/trivy-arm64.sarif"
         }
       },
       "attestation": null,
