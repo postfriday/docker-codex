@@ -10006,7 +10006,9 @@
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
-      "published_tags": {},
+      "published_tags": {
+        "1.0.111": "sha256:2c149f4109f2fd303b20d87c7ca7ab862481b4ac5b9246e68287e462bc7ce65d"
+      },
       "created_at": "2026-11-30T23:25:19.817125+00:00",
       "completed_at": null,
       "cancellation": null,
