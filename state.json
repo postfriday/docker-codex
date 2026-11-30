@@ -9936,10 +9936,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.333"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.111",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:2c149f4109f2fd303b20d87c7ca7ab862481b4ac5b9246e68287e462bc7ce65d",
+      "platform_digests": {
+        "amd64": "sha256:745ab9246b71f2cc47840af91931efab1a08ff0af3328b27fe4bbef34cb51550",
+        "arm64": "sha256:d1b4b09dff2f8c81763f9875476a8dd325c697e1dd24bdf5a5a8ef371d7bf646"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
