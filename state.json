@@ -10046,10 +10046,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.334"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.112",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:b847093332f322d5d9f760118a6796d56bf27c430ede74b2dc95c2871dc9323c",
+      "platform_digests": {
+        "amd64": "sha256:b05a2f43f66fd3fc8f74c0ba0dc561d49a502a23f087e6e080877d8cf5a5032a",
+        "arm64": "sha256:3e02968434509186d0db56c9d5b8c52bab9dc438737ed8c71ffaa7129a959ed5"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
