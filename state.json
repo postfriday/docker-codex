@@ -10227,7 +10227,8 @@
       "last_error": null,
       "failure_issue": null,
       "published_tags": {
-        "1.0.113": "sha256:25f44c2506c1b025def90294d26a5d7ee904f57664b777d4fd09ccec22250c97"
+        "1.0.113": "sha256:25f44c2506c1b025def90294d26a5d7ee904f57664b777d4fd09ccec22250c97",
+        "2882c65": "sha256:25f44c2506c1b025def90294d26a5d7ee904f57664b777d4fd09ccec22250c97"
       },
       "created_at": "2026-12-03T16:35:40.058133+00:00",
       "completed_at": null,
