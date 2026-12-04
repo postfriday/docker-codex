@@ -10288,6 +10288,11 @@
           "digest": "sha256:7cb152cca98758421f971ed5ab5a410bb8cbac391044668a1d990e8ffbd51a90",
           "version": "2.1.336",
           "at": "2026-12-04T09:22:09.934888+00:00"
+        },
+        "arm64:codex": {
+          "digest": "sha256:7cb152cca98758421f971ed5ab5a410bb8cbac391044668a1d990e8ffbd51a90",
+          "version": "0.174.0",
+          "at": "2026-12-04T09:24:00.311940+00:00"
         }
       },
       "reports": {
