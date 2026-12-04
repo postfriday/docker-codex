@@ -10266,7 +10266,7 @@
         "opencode": "1.19.6",
         "claude": "2.1.336"
       },
-      "status": "publishing",
+      "status": "completed",
       "candidate_tag": "candidate-v1.0.114",
       "candidate_digest": "sha256:7cb152cca98758421f971ed5ab5a410bb8cbac391044668a1d990e8ffbd51a90",
       "platform_digests": {
@@ -10327,10 +10327,11 @@
       },
       "attempts": {
         "47304038672:1": {
-          "status": "running",
+          "status": "completed",
           "started_at": "2026-12-04T09:10:39.405156+00:00",
           "run_id": "47304038672",
-          "run_attempt": "1"
+          "run_attempt": "1",
+          "finished_at": "2026-12-04T09:26:36.171294+00:00"
         }
       },
       "failure_count": 0,
@@ -10345,7 +10346,7 @@
         "latest": "sha256:7cb152cca98758421f971ed5ab5a410bb8cbac391044668a1d990e8ffbd51a90"
       },
       "created_at": "2026-12-04T09:10:22.888745+00:00",
-      "completed_at": null,
+      "completed_at": "2026-12-04T09:26:36.171257+00:00",
       "cancellation": null,
       "tag_intents": {
         "1.0.114": "sha256:7cb152cca98758421f971ed5ab5a410bb8cbac391044668a1d990e8ffbd51a90",
