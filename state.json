@@ -10383,7 +10383,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "47392929784:1": {
+          "status": "running",
+          "started_at": "2026-12-04T17:59:55.340702+00:00",
+          "run_id": "47392929784",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
