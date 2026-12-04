@@ -10273,7 +10273,13 @@
         "amd64": "sha256:d906e0e21b13deeb89fb1f4ea75a18d577fb1a3078814c9449cee55e53504d3c",
         "arm64": "sha256:2f5dfa56ef6ea2728621b8a26cfe886909566c0d82d232db6cc49b8f17d5da51"
       },
-      "checks": {},
+      "checks": {
+        "amd64:codex": {
+          "digest": "sha256:7cb152cca98758421f971ed5ab5a410bb8cbac391044668a1d990e8ffbd51a90",
+          "version": "0.174.0",
+          "at": "2026-12-04T09:22:06.529504+00:00"
+        }
+      },
       "reports": {},
       "attestation": null,
       "attempts": {
