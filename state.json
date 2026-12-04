@@ -10273,7 +10273,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "47304038672:1": {
+          "status": "running",
+          "started_at": "2026-12-04T09:10:39.405156+00:00",
+          "run_id": "47304038672",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
