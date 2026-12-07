@@ -10537,7 +10537,8 @@
           "sha256": "4de7c7e54152815e6d8d7992074807058037f21b847771fd5ede62c70e0010f1",
           "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
           "asset": "https://github.com/postfriday/docker-codex/releases/download/untagged-8078f9791daf3ef9ef8c/trivy-arm64.sarif",
-          "sarif_id": "d2bb12d4-f28b-11f1-90c1-133532ee8814"
+          "sarif_id": "d2bb12d4-f28b-11f1-90c1-133532ee8814",
+          "sarif_status": "complete"
         }
       },
       "attestation": {
