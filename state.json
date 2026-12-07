@@ -10508,6 +10508,11 @@
           "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
           "version": "2.1.339",
           "at": "2026-12-07T22:12:42.913645+00:00"
+        },
+        "arm64:codex": {
+          "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
+          "version": "0.174.0",
+          "at": "2026-12-07T22:14:32.794098+00:00"
         }
       },
       "reports": {
