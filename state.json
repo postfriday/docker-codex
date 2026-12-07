@@ -10518,6 +10518,11 @@
           "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
           "version": "1.19.6",
           "at": "2026-12-07T22:14:44.339903+00:00"
+        },
+        "arm64:claude": {
+          "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
+          "version": "2.1.339",
+          "at": "2026-12-07T22:14:46.447623+00:00"
         }
       },
       "reports": {
