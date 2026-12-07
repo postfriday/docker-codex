@@ -10498,6 +10498,11 @@
           "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
           "version": "0.174.0",
           "at": "2026-12-07T22:12:39.224601+00:00"
+        },
+        "amd64:opencode": {
+          "digest": "sha256:fe2aeb17695d7e66931bb0809ccc627fdf7ad2f61575e05ac2e7e5eba2dfe076",
+          "version": "1.19.6",
+          "at": "2026-12-07T22:12:41.365463+00:00"
         }
       },
       "reports": {},
