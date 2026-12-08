@@ -10603,7 +10603,13 @@
         "amd64": "sha256:b56e2891d261f1a7f0e0eaee66e2be3a6d6f2e268cb2a97653ee1e52b709b24e",
         "arm64": "sha256:2c6cfd833eeaf513dced92ca9914aa99bc3b57a3c66413ed50607b02285641ea"
       },
-      "checks": {},
+      "checks": {
+        "amd64:codex": {
+          "digest": "sha256:d82208e03fce878546c8a94786e3a5e4fe29cd6bc999f6193509d48f4ce9b797",
+          "version": "0.174.0",
+          "at": "2026-12-08T20:42:06.196681+00:00"
+        }
+      },
       "reports": {},
       "attestation": null,
       "attempts": {
