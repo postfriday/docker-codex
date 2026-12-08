@@ -10603,7 +10603,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "48154234258:1": {
+          "status": "running",
+          "started_at": "2026-12-08T20:29:04.511253+00:00",
+          "run_id": "48154234258",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
