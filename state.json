@@ -10669,7 +10669,10 @@
       "published_tags": {},
       "created_at": "2026-12-08T20:28:47.343666+00:00",
       "completed_at": null,
-      "cancellation": null
+      "cancellation": null,
+      "tag_intents": {
+        "1.0.117": "sha256:d82208e03fce878546c8a94786e3a5e4fe29cd6bc999f6193509d48f4ce9b797"
+      }
     }
   }
 }
