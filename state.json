@@ -10706,10 +10706,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.340"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.118",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:c55c3443509114fb91a2035a5aed92a2a07c8274d60c8714bf648cef80a0da83",
+      "platform_digests": {
+        "amd64": "sha256:3062cb522de162cc04d47886c42af0eb4db569dbe70eb0a96a08b5e960b2f35b",
+        "arm64": "sha256:ddefa938cc9bce01e45d27e61950483866052d2bb5f84edcfcdb182c68d5e5ab"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
