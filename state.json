@@ -10706,7 +10706,7 @@
         "opencode": "1.19.6",
         "claude": "2.1.340"
       },
-      "status": "verified",
+      "status": "publishing",
       "candidate_tag": "candidate-v1.0.118",
       "candidate_digest": "sha256:c55c3443509114fb91a2035a5aed92a2a07c8274d60c8714bf648cef80a0da83",
       "platform_digests": {
