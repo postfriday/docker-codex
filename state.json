@@ -10828,6 +10828,11 @@
           "digest": "sha256:ea084569636b1cc32ccf1e0bb9fc6f0c9038622f225d29d1188c61dd176ea0a0",
           "version": "0.175.0",
           "at": "2026-12-09T21:13:53.344209+00:00"
+        },
+        "amd64:opencode": {
+          "digest": "sha256:ea084569636b1cc32ccf1e0bb9fc6f0c9038622f225d29d1188c61dd176ea0a0",
+          "version": "1.19.6",
+          "at": "2026-12-09T21:13:56.400086+00:00"
         }
       },
       "reports": {},
