@@ -10713,7 +10713,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "48238816155:1": {
+          "status": "running",
+          "started_at": "2026-12-09T05:48:42.007881+00:00",
+          "run_id": "48238816155",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
