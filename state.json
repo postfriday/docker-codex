@@ -10977,7 +10977,10 @@
           "asset": "https://github.com/postfriday/docker-codex/releases/download/untagged-4d0f4723b5fb040c4e49/trivy-arm64.sarif"
         }
       },
-      "attestation": null,
+      "attestation": {
+        "digest": "sha256:2638023f060e7f5cf0a3251eac346362749069f34e7d3f250f54a4cd5677d5eb",
+        "verified_at": "2026-12-11T03:45:16.203455+00:00"
+      },
       "attempts": {
         "48706243499:1": {
           "status": "running",
