@@ -10906,6 +10906,41 @@
         "1": "sha256:ea084569636b1cc32ccf1e0bb9fc6f0c9038622f225d29d1188c61dd176ea0a0",
         "latest": "sha256:ea084569636b1cc32ccf1e0bb9fc6f0c9038622f225d29d1188c61dd176ea0a0"
       }
+    },
+    "v1.0.120": {
+      "schema_version": 1,
+      "release_id": "v1.0.120",
+      "image_version": "1.0.120",
+      "git_tag": "v1.0.120",
+      "source_sha": "7e8f7b4697b3e4b9e38a85aa454a5a396fbb1ff8",
+      "release_sha": "5e5e0334a9293cb3efb8b68e0f992e492faa52d5",
+      "composition_id": "263b75d79a3a26c3d9f1ed84a9389d2850c3650c1547e2072b84e2728d4c2ffe",
+      "origin": "npm",
+      "previous_versions": {
+        "codex": "0.175.0",
+        "opencode": "1.19.6",
+        "claude": "2.1.341"
+      },
+      "expected_versions": {
+        "codex": "0.177.0",
+        "opencode": "1.19.6",
+        "claude": "2.1.345"
+      },
+      "status": "reserved",
+      "candidate_tag": "candidate-v1.0.120",
+      "candidate_digest": null,
+      "platform_digests": {},
+      "checks": {},
+      "reports": {},
+      "attestation": null,
+      "attempts": {},
+      "failure_count": 0,
+      "last_error": null,
+      "failure_issue": null,
+      "published_tags": {},
+      "created_at": "2026-12-11T03:30:05.170542+00:00",
+      "completed_at": null,
+      "cancellation": null
     }
   }
 }
