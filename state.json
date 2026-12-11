@@ -11043,7 +11043,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "48873787741:1": {
+          "status": "running",
+          "started_at": "2026-12-11T20:55:22.922822+00:00",
+          "run_id": "48873787741",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
