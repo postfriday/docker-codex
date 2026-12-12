@@ -11170,7 +11170,13 @@
           "at": "2026-12-12T11:23:58.367198+00:00"
         }
       },
-      "reports": {},
+      "reports": {
+        "trivy-amd64.sarif": {
+          "sha256": "1ede567104338b635fd477787db2abc629957d2729cf8a48bd7d888fa2f485a7",
+          "digest": "sha256:4ac0d7f6c66b59c23bed7ba659b5be7c6e9fbb9593ae20150c5e1e90751140b0",
+          "asset": "https://github.com/postfriday/docker-codex/releases/download/untagged-b7bcea392e38c26fb052/trivy-amd64.sarif"
+        }
+      },
       "attestation": null,
       "attempts": {
         "48966894834:1": {
