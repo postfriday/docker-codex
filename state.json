@@ -11256,10 +11256,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.346"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.123",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:099bbc6554190fc1f8bb1497a264dfde50490277058361fdbe55101851145278",
+      "platform_digests": {
+        "amd64": "sha256:7c4f79a6ff6bfa37eed0e42a145df77ed5786635e181eb6ffb021feb9df5f1de",
+        "arm64": "sha256:d4a5629ad3a93aacdf712a008dad64c36f816ba2b625f09cd713c5b761e06b7e"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
