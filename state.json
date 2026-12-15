@@ -11438,7 +11438,8 @@
       "failure_issue": null,
       "published_tags": {
         "1.0.124": "sha256:d95f309b4d041308329814c5189017bf6bb2acd74c92c5793c069ffd9856ac03",
-        "d9cd9b3": "sha256:d95f309b4d041308329814c5189017bf6bb2acd74c92c5793c069ffd9856ac03"
+        "d9cd9b3": "sha256:d95f309b4d041308329814c5189017bf6bb2acd74c92c5793c069ffd9856ac03",
+        "d9cd9b3634a28d5fd4472976a884672d8ecd2fb4": "sha256:d95f309b4d041308329814c5189017bf6bb2acd74c92c5793c069ffd9856ac03"
       },
       "created_at": "2026-12-15T05:10:35.544818+00:00",
       "completed_at": null,
