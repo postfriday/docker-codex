@@ -11366,10 +11366,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.347"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.124",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:d95f309b4d041308329814c5189017bf6bb2acd74c92c5793c069ffd9856ac03",
+      "platform_digests": {
+        "amd64": "sha256:7a110a8de5f99ef975b233bd5d018e7ee29ce5c2f87eb5ea62b6e233477d9a2a",
+        "arm64": "sha256:3e2078e2ea5b7256d0dc259592f9844b6ca7ef868006f5be41521fd5292f999f"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
