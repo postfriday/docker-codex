@@ -11557,7 +11557,8 @@
       "tag_intents": {
         "1.0.125": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1",
         "bd0010f": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1",
-        "bd0010f28b2ad1f219e4b61ef62c2dd4dea21c9b": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1"
+        "bd0010f28b2ad1f219e4b61ef62c2dd4dea21c9b": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1",
+        "1.0": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1"
       }
     }
   }
