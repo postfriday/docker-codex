@@ -11549,7 +11549,10 @@
       "published_tags": {},
       "created_at": "2026-12-16T01:13:24.956321+00:00",
       "completed_at": null,
-      "cancellation": null
+      "cancellation": null,
+      "tag_intents": {
+        "1.0.125": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1"
+      }
     }
   }
 }
