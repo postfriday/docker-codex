@@ -11476,10 +11476,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.348"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.125",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:caeac7e5d1bb2da3a0a5eef4dbdbad8fa287ed7dfeade82d047ddc03b099f6d1",
+      "platform_digests": {
+        "amd64": "sha256:96d4bc0d89661777cfa5f324891a93959a83e7a5888b9fe1d25fadb647560ede",
+        "arm64": "sha256:11f312a7c41d71bca8caa285caf98d24f2abf45621d39f7f189ca87f0094e245"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
