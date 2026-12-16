@@ -11593,7 +11593,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "49912571779:1": {
+          "status": "running",
+          "started_at": "2026-12-16T21:45:21.305970+00:00",
+          "run_id": "49912571779",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
