@@ -11586,10 +11586,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.350"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.126",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:3120bd364b01a392a41fef35c0b0b69db0ed63c50375b265613d08e4e2add3b2",
+      "platform_digests": {
+        "amd64": "sha256:dcac8ad6e09f73778c768da2c613c6e092336bad256be299aeef610d75916867",
+        "arm64": "sha256:d40f3235c1d8f661513bb17ea0f8f348dca2e3758568265cd5d8df9a1d6773cb"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
