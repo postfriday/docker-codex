@@ -11659,7 +11659,8 @@
       "published_tags": {
         "1.0.126": "sha256:3120bd364b01a392a41fef35c0b0b69db0ed63c50375b265613d08e4e2add3b2",
         "a67c5ee": "sha256:3120bd364b01a392a41fef35c0b0b69db0ed63c50375b265613d08e4e2add3b2",
-        "a67c5eea4ead0b0401faa02e038c281a3e1dc224": "sha256:3120bd364b01a392a41fef35c0b0b69db0ed63c50375b265613d08e4e2add3b2"
+        "a67c5eea4ead0b0401faa02e038c281a3e1dc224": "sha256:3120bd364b01a392a41fef35c0b0b69db0ed63c50375b265613d08e4e2add3b2",
+        "1.0": "sha256:3120bd364b01a392a41fef35c0b0b69db0ed63c50375b265613d08e4e2add3b2"
       },
       "created_at": "2026-12-16T21:45:01.268105+00:00",
       "completed_at": null,
