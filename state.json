@@ -11818,6 +11818,11 @@
           "digest": "sha256:58718cd79d65da1bcf388d9c95ea52d8b61c2bbd044abd2b280dc88052505286",
           "version": "0.178.0",
           "at": "2026-12-17T16:52:07.724323+00:00"
+        },
+        "amd64:opencode": {
+          "digest": "sha256:58718cd79d65da1bcf388d9c95ea52d8b61c2bbd044abd2b280dc88052505286",
+          "version": "1.19.6",
+          "at": "2026-12-17T16:52:10.493623+00:00"
         }
       },
       "reports": {},
