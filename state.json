@@ -11989,7 +11989,10 @@
       "published_tags": {},
       "created_at": "2026-12-18T00:41:33.790555+00:00",
       "completed_at": null,
-      "cancellation": null
+      "cancellation": null,
+      "tag_intents": {
+        "1.0.129": "sha256:f82e1243f4a05f4101342204a73e514fef24e59d92099d42650957081e97155f"
+      }
     }
   }
 }
