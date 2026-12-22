@@ -12363,7 +12363,14 @@
       "checks": {},
       "reports": {},
       "attestation": null,
-      "attempts": {},
+      "attempts": {
+        "51180562897:1": {
+          "status": "running",
+          "started_at": "2026-12-22T21:59:14.584862+00:00",
+          "run_id": "51180562897",
+          "run_attempt": "1"
+        }
+      },
       "failure_count": 0,
       "last_error": null,
       "failure_issue": null,
