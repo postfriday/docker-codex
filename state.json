@@ -12466,10 +12466,13 @@
         "opencode": "1.19.6",
         "claude": "2.1.356"
       },
-      "status": "reserved",
+      "status": "candidate_saved",
       "candidate_tag": "candidate-v1.0.134",
-      "candidate_digest": null,
-      "platform_digests": {},
+      "candidate_digest": "sha256:9c6ef0a2d9e2e1b61886707a0879858ad2ff00c5f7c503f4a28fa8430127e614",
+      "platform_digests": {
+        "amd64": "sha256:515aab5250a0c07a7933909af4ddac0737da6c95f2b71d94acb0336de4159183",
+        "arm64": "sha256:e5d265254a7292fc49dbd9b29f99415db004fbee2bc3cac76e1993d1c2d6ba50"
+      },
       "checks": {},
       "reports": {},
       "attestation": null,
