@@ -12593,6 +12593,11 @@
           "digest": "sha256:4bc3ea4b9da8ca8a6c7b0c9561707a55eae8c5501024fc83ceecb588690bdc09",
           "version": "1.19.6",
           "at": "2026-12-23T10:14:25.566131+00:00"
+        },
+        "amd64:claude": {
+          "digest": "sha256:4bc3ea4b9da8ca8a6c7b0c9561707a55eae8c5501024fc83ceecb588690bdc09",
+          "version": "2.1.357",
+          "at": "2026-12-23T10:14:27.073250+00:00"
         }
       },
       "reports": {},
