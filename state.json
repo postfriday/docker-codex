@@ -12543,7 +12543,8 @@
       "completed_at": null,
       "cancellation": null,
       "tag_intents": {
-        "1.0.134": "sha256:9c6ef0a2d9e2e1b61886707a0879858ad2ff00c5f7c503f4a28fa8430127e614"
+        "1.0.134": "sha256:9c6ef0a2d9e2e1b61886707a0879858ad2ff00c5f7c503f4a28fa8430127e614",
+        "2eb7593": "sha256:9c6ef0a2d9e2e1b61886707a0879858ad2ff00c5f7c503f4a28fa8430127e614"
       }
     }
   }
